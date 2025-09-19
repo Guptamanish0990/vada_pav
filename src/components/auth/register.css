@@ -1,0 +1,83 @@
+/* ===================== register.css ===================== */
+
+/* overall form spacing */
+.register-form {
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem;
+  max-width: 420px;
+  margin-inline: auto;
+  background: rgba(255,255,255,0.06);
+  border-radius: 20px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.35),
+              inset 0 0 0 1px rgba(255,255,255,0.08);
+  color: #fff;
+}
+.login-card .auth-input {
+  background: rgba(255,255,255,0.9);
+  border-radius: 12px;
+  border: 1px solid rgba(17,24,39,.12);
+}
+
+/* labels */
+.register-form label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: #e5e7eb;
+}
+
+/* inputs */
+.register-form input[type="text"],
+.register-form input[type="email"],
+.register-form input[type="tel"],
+.register-form input[type="password"] {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.9);
+  color: #111827;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.register-form input:focus {
+  border-color: #fb923c;
+  box-shadow: 0 0 0 3px rgba(251,146,60,0.3);
+}
+
+/* error box */
+.register-form .error-box {
+  padding: 0.75rem;
+  border-radius: 12px;
+  background: rgba(239,68,68,0.1);
+  color: #f87171;
+  font-size: 0.9rem;
+}
+
+/* submit button */
+.register-form button[type="submit"] {
+  width: 100%;
+  padding: 0.9rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #f97316, #ef4444);
+  transition: transform 0.15s ease, filter 0.15s ease, opacity 0.2s ease;
+}
+.register-form button[type="submit"]:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+.register-form button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.6;
+  background: #9ca3af;
+}

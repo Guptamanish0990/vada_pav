@@ -1,0 +1,47 @@
+/* src/pages/cart.css */
+/* Subtle card shadow + border smoothing */
+.card-soft {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .06);
+  border: 1px solid rgba(17, 24, 39, .06); /* gray-900 at low alpha */
+}
+
+/* Nice focus for inputs on non-Tailwind focus paths */
+.card-soft input[type="text"],
+.card-soft input[type="email"],
+.card-soft input[type="tel"] {
+  transition: box-shadow .18s ease, border-color .18s ease;
+}
+
+.card-soft input:focus {
+  border-color: #fb923c; /* orange-400 */
+  box-shadow: 0 0 0 3px rgba(251, 146, 60, .35);
+}
+
+/* Radio labels feel clickable */
+.card-soft label {
+  transition: background-color .15s ease, border-color .15s ease;
+}
+
+/* Smooth hover for item rows */
+.card-soft:hover {
+  border-color: rgba(17, 24, 39, .12);
+}
+
+/* Slim, pretty scrollbars for long carts (WebKit & modern browsers) */
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, .12);
+  border-radius: 9999px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0,0,0,.18) transparent;
+}

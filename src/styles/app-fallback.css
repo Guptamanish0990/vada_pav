@@ -1,0 +1,12 @@
+/* src/styles/app-fallback.css */
+
+:root {
+  --orange:#f97316;
+  --red:#ef4444;
+  /* …rest of variables… */
+}
+…
+body {
+  background: var(--gray-50);
+  color: var(--gray-900);
+}
